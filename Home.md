@@ -1,3 +1,3 @@
 Welcome to the MAMEHub wiki!
 
-https://github.com/MisterTea/MAMEHub/wiki/In-game-commands
+<a href="https://github.com/MisterTea/MAMEHub/wiki/In-game-commands">In-game-commands</a>
