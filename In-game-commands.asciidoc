@@ -1,0 +1,8 @@
+Here is a listing of the various in game commands
+To use them hit "t" in game to bring up the chat bar, and then type the command and hit enter.
+
+/lock
+locks the game and prevents any new players from joining
+
+/# ( where # = the number associated with a controller slot, so if you want to control slot 2 type /2)
+changes your controls to the selected controller slot, multiple peers can be assigned to a controller slot.
