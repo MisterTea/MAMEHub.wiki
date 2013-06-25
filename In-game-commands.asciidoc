@@ -1,5 +1,19 @@
-Here is a listing of the various in game commands
+Here is a listing of the various in game commands:
+
+N (remove netstats)
+-------------------
+To remove the blue boxes on the top left & right, hit "n"
+
+Left-Shift + F12 (Start/Stop video recording)
+---------------------------------------------
+Press LSHIFT + F12 to begin recording a webm video, and then press it again when you are finished recording.  The video will be in your nvram/(system)/ folder, and can be played by opening it in any modern browser (chrome, firefox, etc.)
+
+T (chat)
+--------
 To use them hit "t" in game to bring up the chat bar, and then type the command and hit enter.
+
+Special Chat Commands
+=====================
 
 /lock
 locks the game and prevents any new players from joining
