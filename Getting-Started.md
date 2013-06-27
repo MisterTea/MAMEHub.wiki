@@ -29,6 +29,8 @@ If you join a game that you do not have in your collection MAMEHub will attempt 
 ### Step 3 - Invite Your Friends
 ***
 
-* The final step is to find some people to play with. You can bring your own friends or make new ones by chatting inside the lobby. The MAMEHub lobby supports [Markdown Syntax], which enables you to use http://daringfireball.net/projects/markdown/syntax
+* The final step is to find some people to play with. You can bring your own friends or make new ones by chatting to others in the lobby. The MAMEHub chat supports [Markdown Syntax](http://daringfireball.net/projects/markdown/syntax "Markdown Syntax Webpage"), which enables you to use formatted text and links.
 
-* People do not always log into MAMEHub at the same time. By clicking on _Arrange a Game_ you can post a message on the forum to inform others which games you'd like to play and at which times you are available to do so.
+* As in most multiplayer games, it is sometimes hard to find people to play with due to different timezones. By clicking on _Arrange a Game_ you can post a message on the forum to inform others which games you'd like to play and at which times you are available to do so.
+
+* Finally, treat others how you would like to be treated and most of all have fun!
