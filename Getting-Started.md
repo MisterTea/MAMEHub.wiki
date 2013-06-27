@@ -26,14 +26,9 @@ If you join a game that you do not have in your collection MAMEHub will attempt 
 * Once inside the game there are several commands you can use to configure the game or interact with other players. These can be found in the section [In-game-commands](https://github.com/MisterTea/MAMEHub/wiki/In-game-commands) of this Wiki.
 
 
-### Step 3 - Troubleshooting
+### Step 3 - Invite Your Friends
 ***
 
-* **WIP** Make this into a separate chapter?
- 1. Why does my game not start? (turn on log etc/ missing files in ROM/ missing BIOS)
- 2. What is desyncing and what can I do to prevent this? (no savestates, try other platform, same settings, cheats, wait before joining, dont reset/restart when other people are connected, dipswitches)
- 3. Why can't I join somebody's game? (check if you can start it yourself else 1., ports him/you, locked game)
- 4. I don't have a CHD file, now what? / How do I run CDROM games? (chdman)
- 5. What can I do to improve the in-game input lag/choppiness? (priority, command-line, check pings ~200ms)
- 6. Why does my game not show up in the list? (d/l different version, filelist, missing files)
- 6. ...more...????
+* The final step is to find some people to play with. You can bring your own friends or make new ones by chatting inside the lobby. The MAMEHub lobby supports [Markdown Syntax], which enables you to use http://daringfireball.net/projects/markdown/syntax
+
+* People do not always log into MAMEHub at the same time. By clicking on _Arrange a Game_ you can post a message on the forum to inform others which games you'd like to play and at which times you are available to do so.
