@@ -52,7 +52,7 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
 
        Custom CHDs will not show up in the MAMEHub game list, but you can still test it with CSUME.
 
->**Q: What can I do to improve the in-game input lag/choppiness?**
+>**Q: What can I do to improve the in-game input lag / choppiness?**
 
      A: Play with people that show a low ping in the lobby. Pings up to 200ms are playable depending on the type of game. Games that
        need high speed or reflexes, such as Fighters benefit from a low ping (<100ms).
