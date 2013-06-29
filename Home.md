@@ -7,4 +7,4 @@ Welcome to the MAMEHub wiki!
 * [Troubleshooting](https://github.com/MisterTea/MAMEHub/wiki/Troubleshooting "Troubleshooting")
 
 ### Coders:
-* [How CSMAME works](https://github.com/MisterTea/MAMEHub/wiki/How-CSMAME-works] "How CSMAME works")
+* [How CSMAME works](https://github.com/MisterTea/MAMEHub/wiki/How-CSMAME-works "How CSMAME works")
