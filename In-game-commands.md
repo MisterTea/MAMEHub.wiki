@@ -26,6 +26,12 @@ Opens the internal menu of MAME/MESS. From here you can change various settings 
 * ### Scroll Lock (partial/full emulation)
 On some systems, such as the MSX, C64 or Amiga, the entire keyboard is emulated. As a result you can not call up the menu with TAB. You can use Scroll Lock to switch to _Partial Emulation_ to enable the emulator keys.
 
+* ### F2 (factory settings)
+Brings you into the factory setting menu for Arcade games. Here you can change the difficulty and test various (emulated) functions.
+
+* ### F3 (reset game)
+Resets the game. May cause desynchronizing when players are connected to a host.
+
 * ### F11 (show frames & speed)
 Pressing F11 is similar to showing your frames per second in other games as the percentage will show how close your speed is to that of the actual machine. Normally you can also turn on frame skipping if it runs too slow, but in MAMEHub this function is disabled.
 
