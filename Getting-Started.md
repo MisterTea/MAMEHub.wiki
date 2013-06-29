@@ -31,6 +31,8 @@ If you join a game that you do not have in your collection MAMEHub will attempt 
 
 * The final step is to find some people to play with. You can bring your own friends or make new ones by chatting to others in the lobby. The MAMEHub chat supports [Markdown Syntax](http://daringfireball.net/projects/markdown/syntax "Markdown Syntax Webpage"), which enables you to use formatted text and links.
 
+* MAMEHub supports Mumble, which is an open-source voice chat application. It is a great way to talk to people while having your hands free to keep playing. Connect a microphone and select _Launch Mumble_ in the _File_ menu. For more information you can go to the Mumble homepage: [Mumble](http://mumble.sourceforge.net/ "Mumble Voice Chat")
+
 * As in most multiplayer games, it is sometimes hard to find people to play with due to different timezones. By clicking on _Arrange a Game_ you can post a message on the forum to inform others which games you'd like to play and at which times you are available to do so.
 
 * Finally, treat others how you would like to be treated and most of all have fun!
