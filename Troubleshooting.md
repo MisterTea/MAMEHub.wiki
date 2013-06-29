@@ -64,7 +64,7 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
 >**Q: Why does my game not show up in the list?**
 
     A: MAMEHub follows a list of files set up by the MAME community. The reason for this is to make sure people are playing the same
-       versions to keep the lobby clear and avoid unnecessary confusion. If you happen to have an older file it may not show up after
-       you Audit your games.
+       versions, in order to keep the lobby clear and avoid unnecessary confusion. If you happen to have an older file it may not
+       show up after you Audit your games.
 
        Another reason could be that you are missing certain files, such as the BIOS rom.
