@@ -23,7 +23,7 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
        join have opened port 6805 TCP & UDP in your router and firewall(s). Another reason could be that the host has closed the game
        with the /lock command.
 
->**Q: How can I play online without the Java lobby?**
+>**Q: Can I play online without the Java lobby?**
 
     A: Yes you can, you will have to run the file CSUME.EXE from a command prompt. This can be useful for testing games that do not
        (yet) show up in the list or when you have an old PC and the Java applet is slowing your machine down. Another good reason to
