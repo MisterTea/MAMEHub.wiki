@@ -40,7 +40,7 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
        Arcade offline:      CSUME game1
        SNES online host:    CSUME snes -cart game2.smc -server -username Myname1 -port 6805
        Amiga online client: CSUME a500 -flop1 game3.adf -client -hostname 1.2.3.4 -username Myname2 -port 6805
-       C64 offline:         CSUME c64 -cass "C:\Games\MAMEHub2\c64_roms\use brackets when spaces used.tap"
+       C64 offline:         CSUME c64 -cass "C:\Games\MAMEHub2\c64_roms\use quotes if spaces in file.tap"
        TG16/PCE CDROM:      CSUME pce -cart syscard.pce -cdrm game4.chd
 
 >**Q:  I don't have a CHD file, now what? / How do I run CDROM games?**
