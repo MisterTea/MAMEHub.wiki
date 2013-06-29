@@ -56,15 +56,17 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
 
      A: Play with people that show a low ping in the lobby. Pings up to 200ms are playable depending on the type of game. Games that
        need high speed or reflexes, such as Fighters benefit from a low ping (<100ms).
+
        Other options are to raise the priority of CSUME.EXE in the task manager. To do this hit CONTROL+ALT+DELETE, select the
        Processes tab, right-click CSUME.EXE and set the priority to AboveNormal.
+
        Playing through the command line (CSUME, see above) can sometimes help on extremely old machines, although the latest version
        of the MAMEHub lobby is well optimized.
 
 >**Q: Why does my game not show up in the list?**
 
     A: MAMEHub follows a list of files set up by the MAME community. The reason for this is to make sure people are playing the same
-       versions, in order to keep the lobby clear and avoid unnecessary confusion. If you happen to have an older file it may not
+       versions, in order to keep the lobby clear and avoid unnecessary confusion. If you happen to have an older file, it may not
        show up after you Audit your games.
 
        Another reason could be that you are missing certain files, such as the BIOS rom.
