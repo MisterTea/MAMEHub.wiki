@@ -18,16 +18,17 @@ _/lock_ - Locks the game and prevents any new players from joining
 changes your controls to the selected controller slot, multiple peers can be assigned to a controller slot.
 
 
-## Additional useful MAME/MESS commands
+## Useful MAME/MESS commands
 
 * ### TAB (open main menu)
-Open the internal menu of MAME/MESS. From here you can change various settings such as the control keys of a player. You can hit Enter followed by Escape (twice) to change keys back to their default values.
+Opens the internal menu of MAME/MESS. From here you can change various settings such as rebinding the control keys of a player. You can hit Enter followed by Escape (twice) to revert the keys back to the default input.
 
 * ### Scroll Lock (partial/full emulation)
-Some...ablablabla
+On some systems, such as the MSX, C64 or Amiga, the entire keyboard is emulated. As a result you can not call up the menu with TAB. You can use Scroll Lock to switch to _Partial Emulation_ to enable the emulator keys.
+
+* ### F11 (show frames & speed)
+Pressing F11 is similar to showing your frames per second in other games as the percentage will show how close your speed is to that of the actual machine. Normally you can also turn on frame skipping if it runs too slow, but in MAMEHub this function is disabled.
 
 * ### Print Screen + Insert
+By pressing and holding the Print Screen and Insert buttons you can force the emulation to run faster than a real system would be able to. This is useful for games with lengthy loading screens and such. It is best to use this before other players start connected as it may increase the chance of desynchronization (players start seeing different results).
 
-* ### F11
-
-* ### Escape (blabla)
