@@ -14,8 +14,8 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
        unnoticed until the behavior of the other players becomes extremely erratic.
 
        Games that do not support save states are more prone to having desyncs. Make sure all players are using the same (dipswitch)
-       settings or cheats and do not reset the game while others are connected. It is always wise to give the host a minute to set up
-       the same before joining.
+       settings or cheats and do not reset the game while others are connected. Also, it is always wise to give the host a minute to
+       set up the game before joining.
 
 >**Q: Why can't I join somebody's game?**
 
