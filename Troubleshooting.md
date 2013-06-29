@@ -1,52 +1,70 @@
 Having problems getting MAMEHub or a specific game to work? Here is a checklist of questions and possible answers to common problems.
 
->**Q:  Why does my game not start?**
+>**Q: Why does my game not start?**
 
-    A: The first thing you have to do is turn on the event log. You do this by going to _Edit -> Settings_ and check _Show Emulator Log_. Run the game again, wait for a pop-up window and scroll down to read the error.
+    A: The first thing you have to do is turn on the event log. You do this by going to Edit -> Settings and check Show Emulator
+       Log. Run the game again, wait for a pop-up window and scroll down to read the error.
 
-A common reason for a game not starting is a missing BIOS file. Most consoles and home computers need one as do some Arcade games (Neo-Geo, PGM, Naomi). Some games also need a so called CHD file (see below).
+       A common reason for a game not starting is a missing BIOS file. Most consoles and home computers need one as do some Arcade
+       games (Neo-Geo, PGM, Naomi). Some games also need a so called CHD file (see below).
 
->**Q:  What is desyncing and what can I do to prevent this?**
+>**Q: What is desyncing and what can I do to prevent this?**
 
-    A: When 2 or more played desync (desynchronize) it means that their games are no longer showing the same results. Often this goes unnoticed until the behavior of the other players becomes extremely erratic.
+    A: When 2 or more played desync (desynchronize) it means that their games are no longer showing the same results. Often this goes
+       unnoticed until the behavior of the other players becomes extremely erratic.
 
-Games that do not support save states are more prone to having desyncs. Make sure all players are using the same (dipswitch) settings or cheats and do not reset the game while others are connected. It is always wise to give the host a minute to set up the same before joining.
+       Games that do not support save states are more prone to having desyncs. Make sure all players are using the same (dipswitch)
+       settings or cheats and do not reset the game while others are connected. It is always wise to give the host a minute to set up
+       the same before joining.
 
->**Q:  Why can't I join somebody's game?**
+>**Q: Why can't I join somebody's game?**
 
-    A: The emulator log (Edit -> Settings) may show you the reason you cannot connect. Make sure you and the person you're trying to join have opened port 6805 TCP & UDP in your router and firewall(s). Another reason could be that the host has closed the game with the _/lock_ command.
+    A: The emulator log (Edit -> Settings) may show you the reason you cannot connect. Make sure you and the person you're trying to
+       join have opened port 6805 TCP & UDP in your router and firewall(s). Another reason could be that the host has closed the game
+       with the /lock command.
 
->**Q: How can I play online without the Java lobby?
+>**Q: How can I play online without the Java lobby?**
 
-    A: Yes you can, you will have to run the file CSUME.EXE from a command prompt. This can be useful for testing games that do not (yet) show up in the list or when you have an old PC and the Java applet is slowing your machine down. Another good reason to learn how use CSUME is when you wish to revert to an older version due to incompatibilities.
+    A: Yes you can, you will have to run the file CSUME.EXE from a command prompt. This can be useful for testing games that do not
+       (yet) show up in the list or when you have an old PC and the Java applet is slowing your machine down. Another good reason to
+       learn how use CSUME is when you wish to revert to an older version due to incompatibilities.
 
-Go to START -> Run... -> Type: _cmd_
-Move to the MAMEHub2/dist folder with the _cd_ command, for example type: _cd C:\Games\MAMEHub2\dist_
-Finally, make sure your game is in the _roms_ folder and type:
-CSUME <system> -<media> <gamename> -server/-client -hostname <IP number> -username <name> -port <port>
+       Go to START -> Run... -> Type: cmd
+       Move to the MAMEHub2/dist folder with the 'cd' command, for example type: cd C:\Games\MAMEHub2\dist
+       Finally, make sure your game is in the _roms_ folder and type:
+       CSUME <system> -<media> <gamename> -server/-client -hostname <IP number> -username <name> -port <port>
 
-The system name is usually the same as the BIOS ZIP file, game name is the file name and media can be -cart (cartridge), -flop1 (floppy disk), -cass (cassette,tape), -cdrm (CDROM).
+       The system name is usually the same as the BIOS ZIP file, game name is the file name and media can be -cart (cartridge),
+       -flop1 (floppy disk), -cass (cassette,tape), -cdrm (CDROM).
 
-Arcade offline: CSUME game1
-SNES online host: CSUME snes -cart game2.smc -server -username Myname1 -port 6805
-Amiga online client: CSUME a500 -flop1 game3.adf -client -hostname 1.2.3.4 -username Myname2 -port 6805
-C64 offline: CSUME c64 -cass "C:\Games\MAMEHub2\c64_roms\use brackets when spaces used.tap"
-TG16/PCE CDROM: CSUME pce -cart syscard.pce -cdrm game4.chd
+       Arcade offline: CSUME game1
+       SNES online host: CSUME snes -cart game2.smc -server -username Myname1 -port 6805
+       Amiga online client: CSUME a500 -flop1 game3.adf -client -hostname 1.2.3.4 -username Myname2 -port 6805
+       C64 offline: CSUME c64 -cass "C:\Games\MAMEHub2\c64_roms\use brackets when spaces used.tap"
+       TG16/PCE CDROM: CSUME pce -cart syscard.pce -cdrm game4.chd
 
 >**Q:  I don't have a CHD file, now what? / How do I run CDROM games?**
 
-    A: A CHD (Compressed Hard Drive) image file is needed for some hard drive based Arcade games and CDROM games (PS1, N64, SegaCD, TG-16 CDROM). If you only have the original CDROM you can create the CHD yourself. You need the program CHDMAN, which is included in the latest MAME package. The command is _chdman.exe creacd -i "path & name of an ISO image of the CDROM" -o "path & name of the output CHD".
+    A: A CHD (Compressed Hard Drive) image file is needed for some hard drive based Arcade games and CDROM games (PS1, N64, SegaCD,
+       TG-16 CDROM). If you only have the original CDROM you can create the CHD yourself. You need the program CHDMAN, which is
+       included in the latest MAME package.
+       The command is _chdman.exe creacd -i "path & name of an ISO image of the CDROM" -o "path & name of the output CHD".
 
-Custom CHDs will not show up in the MAMEHub game list, but you can still test it with CSUME.
+       Custom CHDs will not show up in the MAMEHub game list, but you can still test it with CSUME.
 
 >**Q: What can I do to improve the in-game input lag/choppiness?**
 
-     A: Play with people that show a low ping in the lobby. Pings up to 200ms are playable depending on the type of game. Games that need high speed or reflexes, such as Fighters benefit from a low ping (<100ms).
-Other options are to raise the priority of CSUME.EXE in the task manager. To do this hit CONTROL+ALT+DELETE, select the Processes tab, right-click CSUME.EXE and set the priority to AboveNormal.
-Playing through the command line (CSUME, see above) can sometimes help on extremely old machines, although the latest version of the MAMEHub lobby is well optimized.
+     A: Play with people that show a low ping in the lobby. Pings up to 200ms are playable depending on the type of game. Games that
+       need high speed or reflexes, such as Fighters benefit from a low ping (<100ms).
+       Other options are to raise the priority of CSUME.EXE in the task manager. To do this hit CONTROL+ALT+DELETE, select the
+       Processes tab, right-click CSUME.EXE and set the priority to AboveNormal.
+       Playing through the command line (CSUME, see above) can sometimes help on extremely old machines, although the latest version
+       of the MAMEHub lobby is well optimized.
 
 >**Q: Why does my game not show up in the list?**
 
-    A: MAMEHub follows a list of files set up by the MAME community. The reason for this is to make sure people are playing the same versions to keep the lobby clear and avoid unnecessary confusion. If you happen to have an older file it may not show up after you Audit your games.
+    A: MAMEHub follows a list of files set up by the MAME community. The reason for this is to make sure people are playing the same
+       versions to keep the lobby clear and avoid unnecessary confusion. If you happen to have an older file it may not show up after
+       you Audit your games.
 
-Another reason could be that you are missing certain files, such as the BIOS rom.
+       Another reason could be that you are missing certain files, such as the BIOS rom.
