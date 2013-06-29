@@ -10,7 +10,7 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
 
 >**Q: What is desyncing and what can I do to prevent this?**
 
-    A: When 2 or more played desync (desynchronize) it means that their games are no longer showing the same results. Often this goes
+    A: When 2 or more played desync (desynchronize) it means that their games are no longer showing the same results. This often goes
        unnoticed until the behavior of the other players becomes extremely erratic.
 
        Games that do not support save states are more prone to having desyncs. Make sure all players are using the same (dipswitch)
