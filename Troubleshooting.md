@@ -55,7 +55,7 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
 >**Q: What can I do to improve the in-game input lag / choppiness?**
 
      A: Play with people that show a low ping in the lobby. Pings up to 200ms are playable depending on the type of game. Games that
-       need high speed or reflexes, such as Fighters benefit from a low ping (<100ms).
+       need high speed or reflexes, such as Fighters, benefit from a low ping (<100ms).
 
        Other options are to raise the priority of CSUME.EXE in the task manager. To do this hit CONTROL+ALT+DELETE, select the
        Processes tab, right-click CSUME.EXE and set the priority to AboveNormal.
