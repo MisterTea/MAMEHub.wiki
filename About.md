@@ -4,5 +4,5 @@ As of version 2.06 it uses UME (Universal Machine Emulator), which is a combinat
 
 MAMEHub consists of a Java based application, which functions as a lobby and is wrapped around the actual Client-Server adaptation of UME, called CSUME. From inside the lobby players can chat, create and join games. Missing files are shared automatically between players, provided that you own the rights to use it, offering a very simple and user-friendly environment to play games.
 
-MAMEHub is a hobbyist project, therefore is not intended for commercial use. No games/ROMs are located on the server, they are client side only.
+MAMEHub is a hobbyist project, therefore not intended for commercial use. No games/ROMs are located on the server, they are client side only.
 
