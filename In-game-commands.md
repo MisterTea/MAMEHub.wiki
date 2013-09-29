@@ -15,7 +15,7 @@ Hit "t" inside the game to bring up the chat bar, then type your message and hit
 _/lock_ - Locks the game and prevents any new players from joining
 
   _/#_ - ( where # = the number associated with a controller slot, so if you want to control player 2, type /2)
-changes your controls to the selected controller slot, multiple peers can be assigned to a controller slot.
+changes your controls to the selected controller slot, multiple peers can be assigned to the same controller slot. This can be useful for turn-based games, where player 2 can type /1 to share controls with player 1.
 
 
 ## Useful MAME/MESS commands
