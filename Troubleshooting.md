@@ -20,6 +20,7 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
 
     A: The emulator log (Edit -> Settings) may show you the reason you cannot connect. Make sure you and the person you're trying to
        join have opened port 6805 TCP & UDP in your routers and firewalls.
+
        Locked games also prevent other users from entering. A game closes automatically after a couple of minutes or the host can do
        it manually with the /lock command.
 
