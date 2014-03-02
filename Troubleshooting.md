@@ -5,8 +5,9 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
     A: MAMEHub follows a list of files set up by the MAME and MESS community. The reason for this is to make sure people are
        playing the same versions in order to keep the lobby clear and avoid unnecessary confusion.
 
-       Games that you can download from others in the lobby are shown with a downward arrow. Verified games that you own yourself
-       are down with green checkmarks. If a game is not on the list, nobody has it.
+       The game list can display 2 types of icons in front of a title, a downward arrow and a green checkmark. Games that you can
+       download from other people in the lobby are shown with a downward arrow. Verified games that you own yourself have green
+       checkmarks. If a certain game is not on the list, nobody currently has it or it's not a common ROM (EG: translations & hacks).
 
        Even if you have the correct game it still may not show up with a green check mark. There are various reasons for this:
 
