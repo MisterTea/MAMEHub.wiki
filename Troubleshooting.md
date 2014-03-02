@@ -88,7 +88,7 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
        CRC32 and SHA1 checksum of your CHD is HashMyFiles (http://www.nirsoft.net/utils/hash_my_files.html). Finally, make sure the
        file name matches the name in the XML file.
 
-       An example: To add a custom CHD named CustomGame1.chd with an SHA1 of 8d1g1tc0d38d1g1tc0d38d1g1tc0d38d1g1tc0d3 and an CRC32 of
+       An example: To add a custom CHD named CustomGame1.chd with an SHA1 of 8d1g1tc0d38d1g1tc0d38d1g1tc0d38d1g1tc0d3 and a CRC32 of
        8d1g1tc0d3 to the Japanese Playstation I will have to edit (or create, if the file does not exist) psj.xml and make sure it
        contains at least the following lines:
 
