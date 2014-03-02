@@ -2,19 +2,27 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
 
 >**Q: Why does my game not show up in the list?**
 
-    A: MAMEHub follows a list of files set up by the MAME community. The reason for this is to make sure people are playing the same
-       versions, in order to keep the lobby clear and avoid unnecessary confusion. If you happen to have an older file, it may not
-       show up after you Audit your games.
+    A: MAMEHub follows a list of files set up by the MAME and MESS community. The reason for this is to make sure people are
+       playing the same versions in order to keep the lobby clear and avoid unnecessary confusion.
 
-       Another reason could be that you are missing certain files, such as the BIOS rom.
+       Games that you can download from others in the lobby are shown with a downward arrow. Verified games that you own yourself
+       are down with green checkmarks. If a game is not on the list, nobody has it.
+
+       Even if you have the correct game it still may not show up with a green check mark. There are various reasons for this:
+
+       - The ROM may be too old and is missing the correct files.
+       - Consoles often require an additional BIOS file (EG: snes.zip), which has to be placed in the main ROMs directory.
+       - The games for these consoles have to be placed in a sub-folder in your main ROMs directory, with the name of the system
+         written in small case letters (EG: ../roms/snes).
+
 
 >**Q: Why does my game not start?**
 
-    A: The first thing you have to do is turn on the event log. You do this by going to Edit -> Settings and check Show Emulator
-       Log. Run the game again, wait for a pop-up window and scroll down to read the error.
+    A: The first thing you have to do is turn on the event log. You do this by going to Edit -> Settings and check the Show Emulator
+       Log option. Run the game again, wait for a pop-up window and scroll down to read the error.
 
        A common reason for a game not starting is a missing BIOS file. Most consoles and home computers need one as do some Arcade
-       games (Neo-Geo, PGM, Naomi). Some games also need a so called CHD file (see below).
+       games (Neo-Geo, Capcpm, PGM, Naomi). Some games also need a so called CHD file (see below).
 
 >**Q: Why can't I join somebody's game?**
 
