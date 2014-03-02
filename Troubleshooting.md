@@ -92,7 +92,8 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
        chdman.exe info -i "path & name of the CHD file"
 
        An example: To add a custom CHD named CustomGame1.chd with an SHA1 of 8d1g1tc0d38d1g1tc0d38d1g1tc0d38d1g1tc0d3 to the Japanese
-       Playstation you will have to edit (or create, if the file does not exist) psj.xml and make sure you add the following code below the fourth line from the top:
+       Playstation you will have to edit (or create, if the file does not exist) psj.xml and make sure you add the following code
+       below the fourth line from the top:
 
        <software name="CustomGame1">
           <description>CustomGame1</description>
