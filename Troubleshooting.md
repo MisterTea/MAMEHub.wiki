@@ -77,7 +77,7 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
 
     A: A CHD (Compressed Hard Drive) image file is needed for some hard drive based Arcade games and CDROM games (PS1, N64, SegaCD,
        PCE CDROM). If you only have the original CDROM or ISO you can create the CHD yourself. You need the LATEST VERSION of the
-       program CHDMAN.EXE, which is included in the every official MAME package.
+       program CHDMAN.EXE, which is included in the official MAME package.
        The command is (with the quotes):
 
        chdman.exe createcd -i "path & name of an ISO or CUE image of the CDROM" -o "path & name of the output CHD"
