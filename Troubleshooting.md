@@ -87,7 +87,7 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
 
        Inside you will see files with the .xml extension. You can simply open them in Notepad, Wordpad or any other text editor. Each
        CHD-based game is verified by its SHA1 checksum, which is unique for every file. Use the following command to retrieve the
-       correct checksum:
+       correct checksum (copy the SHA1 not the Data SHA1):
 
        chdman.exe info -i "path & name of the CHD file"
 
