@@ -15,8 +15,7 @@ The following video explains all you need to know about the HOWs and WHYs of por
 ***
 
 * To run a game you need a couple of things. The game itself, usually called a **ROM** and sometimes you also need a file that emulates the system **BIOS**. Both files must remain **ZIP**-ed and placed inside MAMEHub's _roms_ folder. Most arcade games do not require a BIOS (except NEOGEO, PGM, NAOMI etc.), neither do the NES, TurboGrafx-16 (PC Engine) or Sega Genesis (Mega Drive).
-Games that are run from a CD-ROM (PlayStation, Nintendo64, Genesis SegaCD, etc.) or hard drive, such as the arcade version of Killer Instinct, require an additional Compressed Hard Drive(**CHD**) image file.
-  Arcade ROMs can be placed in the default folder (../MAMEHubRepo/Binaries/roms) or you can specify your own
+Games that are run from a CD-ROM (PlayStation, Nintendo64, Genesis SegaCD, etc.) or hard drive, such as the arcade version of Killer Instinct, require an additional Compressed Hard Drive(**CHD**) image file. Arcade ROMs can be placed in the default folder (../MAMEHubRepo/Binaries/roms) or you can specify your own
 folder by selecting the _Audit >> Select Folders_ menu-item. (CAUTION: Do not remove the default ../roms entry!!). On the other hand, console and home computer games have to be placed in a sub-folder inside your main ROM directory. The names for these folders have to be in lower case and can be found in the 'Filter by Machine' drop-down menu. Most short names for these systems are fairly common though, such as the Super Nintendo Entertainment System. The correct path would then be something like _../roms/snes_.
 
 * After you collected all your favorite games start up MAMEHub. In order to get your game to show up in the list of games you need to **audit** or verify it. You do this by going into the _Audit_ menu-item and selecting _Rescan Folders_. This can take several minutes, depending on how many games you have and how fast your computer is.
