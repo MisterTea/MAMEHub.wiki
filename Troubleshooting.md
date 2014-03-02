@@ -23,7 +23,7 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
        Log option. Run the game again, wait for a pop-up window and scroll down to read the error.
 
        A common reason for a game not starting is a missing BIOS file. Most consoles and home computers need one as do some Arcade
-       games (Neo-Geo, Capcpm, PGM, Naomi). Some games also need a so called CHD file (see below).
+       games (Neo-Geo, Capcom, PGM, Naomi). Some games also need a so called CHD file (see below).
 
 >**Q: Why can't I join somebody's game?**
 
