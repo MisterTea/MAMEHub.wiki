@@ -3,7 +3,7 @@ Before you can start playing all your favorite games you will need to go through
 ### Step 1 - The Prerequisites
 ***
 
-* First of all make sure you forward port **6805** for both TCP and UDP on your router and allow full access to zsync.exe, Updater.exe, CSUME.exe and MAMEHubClientt.exe in your personal firewall. (Windows Firewall is automatically configured when installing MAMEhub).
+* First of all make sure you forward port **6805** for both TCP and UDP on your router and allow full access to zsync.exe, Updater.exe, CSUME.exe and MAMEHubClient.exe in your personal firewall. (Windows Firewall is automatically configured when installing MAMEhub).
 The following video explains all you need to know about the HOWs and WHYs of port forwarding: [Ports](http://www.youtube.com/watch?v=I9AE3lCKqxA "Port Forwarding")
 
 * MAMEHub v3 requires **Java 1.7** or up to function properly. Having traces of older versions or running multiple versions of Java can sometimes cause glitches, so unless you know what you are doing, your safest bet is to first uninstall Java completely (for Windows users: *Control Panel - Add or Remove Programs* then use *Search* to find and remove folders named _Sun_ or _Java_ in your Documents & Settings folder) and reinstall the latest release from the official site: [Java](http://java.com/en/download/index.jsp "Java")
