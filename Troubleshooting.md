@@ -76,30 +76,37 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
 >**Q:  I don't have a CHD file, now what? / How do I run CDROM games?**
 
     A: A CHD (Compressed Hard Drive) image file is needed for some hard drive based Arcade games and CDROM games (PS1, N64, SegaCD,
-       TG-16 CDROM). If you only have the original CDROM or ISO you can create the CHD yourself. You need the program CHDMAN.EXE,
-       which is included in the latest MAME package.
-       The command is: chdman.exe createcd -i "path & name of an ISO image of the CDROM" -o "path & name of the output CHD"
+       TG-16 CDROM). If you only have the original CDROM or ISO you can create the CHD yourself. You need the LATEST VERSION of the
+       program CHDMAN.EXE, which is included in the every official MAME package.
+       The command is:
+
+       chdman.exe createcd -i "path & name of an ISO or CUE image of the CDROM" -o "path & name of the output CHD"
 
        Custom CHDs will not show up in the MAMEHub game list. You have the choice of running the game with CSUME (see above) or
        manually add it to a so called XML-file. Each system has its own file, which can be found in the HASH folder.
 
        Inside you will see files with the .xml extension. You can simply open them in Notepad, Wordpad or any other text editor. Each
-       CHD-based game is verified by its checksum, which is unique for every file, and its name. A good free tool to retrieve the
-       CRC32 and SHA1 checksum of your CHD is HashMyFiles (http://www.nirsoft.net/utils/hash_my_files.html). Finally, make sure the
-       file name matches the name in the XML file.
+       CHD-based game is verified by its SHA1 checksum, which is unique for every file. Use the following command to retrieve the
+       correct checksum:
 
-       An example: To add a custom CHD named CustomGame1.chd with an SHA1 of 8d1g1tc0d38d1g1tc0d38d1g1tc0d38d1g1tc0d3 and a CRC32 of
-       8d1g1tc0d3 to the Japanese Playstation I will have to edit (or create, if the file does not exist) psj.xml and make sure it
+       chdman.exe info -i "path & name of the CHD file"
+
+       An example: To add a custom CHD named CustomGame1.chd with an SHA1 of 8d1g1tc0d38d1g1tc0d38d1g1tc0d38d1g1tc0d3 to the Japanese Playstation I will have to edit (or create, if the file does not exist) psj.xml and make sure it
        contains at least the following lines:
 
-       <software name="CustumGame1">
-          <description>CustomGame1</description>
-          <year>19??</year>
-          <publisher>&lt;unknown&gt;</publisher>
-          <sharedfeat name="compatibility" value="NTSC-J"/>
-          <part name="cdrom" interface="psx_cdrom">
-             <diskarea name="cdrom">
-                <disk name="CustomGame1.chd" crc="8d1g1tc0d3" sha1="8d1g1tc0d38d1g1tc0d38d1g1tc0d38d1g1tc0d3" />
-             </diskarea>
-          </part>
-       </software>
+       <?xml version="1.0"?>
+       <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
+       <softwarelist name="psj" description="Sony Playstation CD-ROMs (Jpn)">
+
+          <software name="CustomGame1">
+             <description>CustomGame1</description>
+             <year>19??</year>
+             <publisher>&lt;unknown&gt;</publisher>
+             <part name="cdrom" interface="psx_cdrom">
+                <diskarea name="cdrom">
+                   <disk name="CustomGame1.chd" sha1="8d1g1tc0d38d1g1tc0d38d1g1tc0d38d1g1tc0d3" />
+                </diskarea>
+             </part>
+          </software>
+
+       </softwarelist>
