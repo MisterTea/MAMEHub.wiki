@@ -91,22 +91,16 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
 
        chdman.exe info -i "path & name of the CHD file"
 
-       An example: To add a custom CHD named CustomGame1.chd with an SHA1 of 8d1g1tc0d38d1g1tc0d38d1g1tc0d38d1g1tc0d3 to the Japanese Playstation I will have to edit (or create, if the file does not exist) psj.xml and make sure it
-       contains at least the following lines:
+       An example: To add a custom CHD named CustomGame1.chd with an SHA1 of 8d1g1tc0d38d1g1tc0d38d1g1tc0d38d1g1tc0d3 to the Japanese
+       Playstation you will have to edit (or create, if the file does not exist) psj.xml and make sure you add the following code below the fourth line from the top:
 
-       <?xml version="1.0"?>
-       <!DOCTYPE softwarelist SYSTEM "softwarelist.dtd">
-       <softwarelist name="psj" description="Sony Playstation CD-ROMs (Jpn)">
-
-          <software name="CustomGame1">
-             <description>CustomGame1</description>
-             <year>19??</year>
-             <publisher>&lt;unknown&gt;</publisher>
-             <part name="cdrom" interface="psx_cdrom">
-                <diskarea name="cdrom">
-                   <disk name="CustomGame1.chd" sha1="8d1g1tc0d38d1g1tc0d38d1g1tc0d38d1g1tc0d3" />
-                </diskarea>
-             </part>
-          </software>
-
-       </softwarelist>
+       <software name="CustomGame1">
+          <description>CustomGame1</description>
+          <year>19??</year>
+          <publisher>&lt;unknown&gt;</publisher>
+          <part name="cdrom" interface="psx_cdrom">
+             <diskarea name="cdrom">
+                <disk name="CustomGame1.chd" sha1="8d1g1tc0d38d1g1tc0d38d1g1tc0d38d1g1tc0d3" />
+             </diskarea>
+          </part>
+       </software>
