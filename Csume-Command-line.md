@@ -12,6 +12,7 @@ sets the port that csume communicates on for this session, it is necessary to ha
 example "-port 68065"
 
 **-server**
+
 designate the session as the server side for a multiplayer session, i.e the host. Only one user should be using this command.
 
 **-client**
