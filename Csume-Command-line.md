@@ -2,7 +2,7 @@ All commands that work for mame also works for csume (the back end emulator for 
 In addition there are some unique commands necessary for online play
 
 -hostname [ip number]
-Used to connect to a server, you will need to get the ip address of the server (The host). If you are the host and you do not know your ip address, an easy way to find out is at http://www.whatsmyip.org.
+-Used to connect to a server, you will need to get the ip address of the server (The host). If you are the host and you do not know your ip address, an easy way to find out is at http://www.whatsmyip.org.
 example "-hostname 555.555.555.555"
 
 -Port [port number]
