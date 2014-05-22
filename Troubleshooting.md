@@ -105,3 +105,7 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
              </diskarea>
           </part>
        </software>
+
+>**Q: Why does do my Dip switches, Game Configuration not match the host?**
+
+    A: Csume is able to mirror the "Tab menu" settings so that the client revices the same configuration as the Host. However It is currently bugged so that it will not show in the clients UI the proper settings even though the feature works as intended other wise.
