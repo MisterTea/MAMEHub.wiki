@@ -101,7 +101,7 @@ Having problems getting MAMEHub or a specific game to work? Here is a checklist 
           <publisher>&lt;unknown&gt;</publisher>
           <part name="cdrom" interface="psx_cdrom">
              <diskarea name="cdrom">
-                <disk name="CustomGame1.chd" sha1="8d1g1tc0d38d1g1tc0d38d1g1tc0d38d1g1tc0d3" />
+                <disk name="CustomGame1" sha1="8d1g1tc0d38d1g1tc0d38d1g1tc0d38d1g1tc0d3" />
              </diskarea>
           </part>
        </software>
