@@ -9,7 +9,7 @@ example "-hostname 555.555.555.555"
 **-Port [port number]**
 
 sets the port that csume communicates on for this session, it is necessary to have said port forwarded.
-example "-port 68065"
+example "-port 6805"
 
 **-server**
 
