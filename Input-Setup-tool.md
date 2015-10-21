@@ -6,7 +6,7 @@ Here are the configurations, let me know if I'm missing anything:
 
 This is the 4 buttons on the right, 4 trigger buttons, 2 analog sticks, start button, select button (which inserts coins for arcade), and 1 d-pad.
 
-This setup covers almost everything.  Some of the buttons aren't used for certain systems, but the ones that are used work correctly.  The following are exceptions that have to be entered manually:
+This setup covers almost everything.  Some of the buttons aren't used for certain systems, but the ones that are used feel natural.  The following are exceptions that have to be entered manually:
 
 2. Street Fighter
 
