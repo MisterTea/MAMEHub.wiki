@@ -1,0 +1,7 @@
+loginId=(your login name)
+loginPassword=(this is encrypted, don't try to set it yourself)
+allowUploading=[true,false]  (whether you want to share your library)
+showEmulatorLog=[true,false] (if you want to see emulator logs after leaving a game)
+basePort=6805  (the port you must have open to use mamehub)
+secondaryPort=6806 (a secondary port that I plan on using in the future)
+serverUrl=http://10ghost.net:8080  (the mamehub server location)
