@@ -8,13 +8,9 @@ This is the 4 buttons on the right, 4 trigger buttons, 2 analog sticks, start bu
 
 This setup covers almost everything.  Some of the buttons aren't used for certain systems, but the ones that are used feel natural.  The following are exceptions that have to be entered manually:
 
-### Street Fighter
+### Street Fighter / Genesis / PC-Engine
 
 In this case, there is one analog stick and 2 rows of 3 buttons, start button, select/coin button.
-
-### Neo-Geo
-
-In this case, there is one analog stick and one row of 4 buttons, start button, select/coin button.
 
 ### N64
 
