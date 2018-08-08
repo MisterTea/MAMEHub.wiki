@@ -36,11 +36,11 @@ Be sure to replace "6806" "Yourname" and "555.555.555.555" with the appropriate 
 
 **Running as a Host**
 
-csume carpolo -server -port 6805 -username Yourname
+csume64 carpolo -server -port 6805 -username Yourname
 
 **Running as a Client**
 
-csume carpolo -client -port 6805 -hostname 555.555.555.555 -username Yourname
+csume64 carpolo -client -port 6805 -hostname 555.555.555.555 -username Yourname
 
 **Running a snes game on a 64-bit system**
 
@@ -48,8 +48,8 @@ csume64 snes manau -cart
 
 **Running CTR Psx 4 person mulitplayer as a server using a long name rom**
 
-csume psu -port1 multitap -port1:multitap:a digital_pad -port1:multitap:b digital_pad -port1:multitap:c digital_pad -port1:multitap:d digital_pad -cdrm "c:/MAMEHub/MAMEHubRepo/Binaries/roms/CTR - Crash Team Racing (USA).chd" -port 6805 -server -username Yourname
+csume64 psu -port1 multitap -port1:multitap:a digital_pad -port1:multitap:b digital_pad -port1:multitap:c digital_pad -port1:multitap:d digital_pad -cdrm "c:/MAMEHub/MAMEHubRepo/Binaries/roms/CTR - Crash Team Racing (USA).chd" -port 6805 -server -username Yourname
 
 **And as client**
 
-csume psu -port1 multitap -port1:multitap:a digital_pad -port1:multitap:b digital_pad -port1:multitap:c digital_pad -port1:multitap:d digital_pad -cdrm "c:/MAMEHub/MAMEHubRepo/Binaries/roms/CTR - Crash Team Racing (USA).chd" -port 6805 -client -hostname 555.555.555.555 -username Yourname
+csume64 psu -port1 multitap -port1:multitap:a digital_pad -port1:multitap:b digital_pad -port1:multitap:c digital_pad -port1:multitap:d digital_pad -cdrm "c:/MAMEHub/MAMEHubRepo/Binaries/roms/CTR - Crash Team Racing (USA).chd" -port 6805 -client -hostname 555.555.555.555 -username Yourname
