@@ -32,7 +32,7 @@ Add "-port1 multitap -port1:multitap:a digital_pad -port1:multitap:b digital_pad
 
 **More examples**
 
-Be sure to replace "6806" "Yourname" and "555.555.555.555" with the appropriate information if your copying and pasting
+Be sure to replace "6805" "Yourname" and "555.555.555.555" with the appropriate information if your copying and pasting
 
 **Running as a Host**
 
