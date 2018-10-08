@@ -3,12 +3,15 @@ Before you can start playing all your favorite games you will need to go through
 ### Step 1 - The Prerequisites
 ***
 
+**EDIT OKTOBER 2018 - The Java client will soon be abandoned and replaced with an improved version of MAMEHub which no longer relies on any one specific front-end. The plan is to use Discord as a lobby and server bots to set up games. Join us at the [MAMEHub Discord Server](https://discord.gg/KpNqFE) for questions, suggestions or support.**
+
+
 * First of all make sure you forward port **6805** for both TCP and UDP on your router and allow full access to zsync.exe, Updater.exe, CSUME.exe and MAMEHubClient.exe in your personal firewall. (Windows Firewall is automatically configured when installing MAMEhub).
 The following video explains all you need to know about the HOWs and WHYs of port forwarding: [Ports](http://www.youtube.com/watch?v=I9AE3lCKqxA "Port Forwarding")
 
-* MAMEHub v3 requires **Java 1.7** or up to function properly. Having traces of older versions or running multiple versions of Java can sometimes cause glitches, so unless you know what you are doing, your safest bet is to first uninstall Java completely (for Windows users: *Control Panel - Add or Remove Programs* then use *Search* to find and remove folders named _Sun_ or _Java_ in your Documents & Settings folder) and reinstall the latest release from the official site: [Java](http://java.com/en/download/index.jsp "Java")
+* MAMEHub v4 requires **Java 1.7** or higher to function properly. Having traces of older versions or running multiple versions of Java can sometimes cause glitches, so unless you know what you are doing, your safest bet is to first uninstall Java completely (for Windows users: *Control Panel - Add or Remove Programs* then use *Search* to find and remove folders named _Sun_ or _Java_ in your Documents & Settings folder) and reinstall the latest release from the official site: [Java](http://java.com/en/download/index.jsp "Java")
 
-* Now you are ready to download and install MAMEHub. Go to http://www.mamehub.info/download and install the version that applies to you. This page also contains a detailed guide on how to proceed. If you need additional help or information, feel free to post in the official forum's [Help](http://forum.mamehub.info/viewforum.php?f=5&sid=ab1376d267fb5e0ee286d0dd06a7e4f1 "Forum - Help") section. (Do not ask for games or links to games on the forum).
+* Now you are ready to download and install MAMEHub. Get the latest version [HERE](http://10ghost.net/MAMEHubDownloads/MAMEHub_4.0.zip). This page also contains a detailed guide on how to proceed. If you need additional help or information, feel free to post in the official forum's [Help](http://forum.mamehub.info/viewforum.php?f=5&sid=ab1376d267fb5e0ee286d0dd06a7e4f1 "Forum - Help") section. (Do not ask for games or links to games on the forum).
 
 
 ### Step 2 - Play Your First Game
