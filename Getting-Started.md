@@ -3,9 +3,6 @@ Before you can start playing all your favorite games you will need to go through
 ### Step 1 - The Prerequisites
 ***
 
-**EDIT OKTOBER 2018 - The Java client will soon be abandoned and replaced with an improved version of MAMEHub which no longer relies on any one specific front-end. The plan is to use Discord as a lobby and server bots to set up games. Join us at the [MAMEHub Discord Server](https://discord.gg/KpNqFE) for questions, suggestions or support.**
-
-
 * First of all make sure you forward port **6805** for both TCP and UDP on your router and allow full access to zsync.exe, Updater.exe, CSUME.exe and MAMEHubClient.exe in your personal firewall. (Windows Firewall is automatically configured when installing MAMEhub).
 The following video explains all you need to know about the HOWs and WHYs of port forwarding: [Ports](http://www.youtube.com/watch?v=I9AE3lCKqxA "Port Forwarding")
 
