@@ -1,6 +1,6 @@
 Welcome to the MAMEHub wiki!
 
-**OKTOBER 2018 - The Java client will soon be abandoned and replaced with an improved version of MAMEHub which no longer relies on any one specific front-end. The plan is to use Discord as a lobby and server bots to set up games. Join us at the [MAMEHub Discord Server](https://discord.gg/KpNqFE) for questions, suggestions or support.**
+**OKTOBER 2018 - The old Java client will soon be abandoned and replaced with an improved version of MAMEHub which no longer relies on any one specific front-end. The plan is to use Discord as a lobby and server bots to set up games. Join us at the [MAMEHub Discord Server](https://discord.gg/KpNqFE) for questions, suggestions or support.**
 
 ### Gamers:
 * [About](https://github.com/MisterTea/MAMEHub/wiki/About "About")
